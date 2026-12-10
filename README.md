@@ -1,3 +1,3 @@
 # apnacollege-demo
-this is my first git repository
-author- Ishanvi Bansal
+this is my first git repository.
+Author- Ishanvi Bansal
